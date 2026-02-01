@@ -1,0 +1,8 @@
+{
+  "name": "Mazdooron Ka Dost",
+  "description": "A hyperlocal job marketplace connecting daily wage workers with employers. Features role-based flows, AI-assisted job posting, and real-time job discovery.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
